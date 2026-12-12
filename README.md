@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="1000" src="https://github.com/yetone/yetone/assets/1206493/20ebd0ac-3e85-432a-a3ac-c12319c7db83" />
+  <img width="1000" src="[(https://i.pinimg.com/474x/86/31/78/863178b33e4c6840dd1676bf9d5097a7.jpg)]" />
 </p>
 
-If you like my work, please [Sponsor me ❤️](https://patreon.com/yetone); it would be a great help to me.
+
